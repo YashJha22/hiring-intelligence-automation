@@ -1,0 +1,48 @@
+# Hiring Signal Intelligence Tool
+
+This project collects publicly available job listings from multiple sources and exports structured CSV reports.
+
+It was built to help recruitment agencies identify companies actively hiring for technical roles without manually browsing job boards.
+
+## What It Does
+
+- Aggregates job listings from multiple public sources  
+- Filters by keyword (e.g., software engineer, data engineer)  
+- Filters by location  
+- Removes duplicate companies  
+- Exports results as a timestamped CSV file  
+
+The output is structured and ready to use for outreach or CRM import.
+
+## How to Run
+
+Clone the repository:
+
+```bash
+git clone <your-repo-link>
+cd hiring_intelligence_tool
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+Run the tool:
+
+```bash
+python hiring_tool.py --keyword engineer --location remote --output results.csv
+```
+
+The generated CSV includes:
+
+- Company  
+- Job Title  
+- Location  
+- Job URL  
+- Timestamp  
+
+## Intended Use
+
+This tool is intended for recruitment agencies or consultants who want a simple way to monitor hiring activity in specific markets.
+
+The project is modular and can be extended with additional job sources or automation workflows.
+
